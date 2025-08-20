@@ -1,0 +1,44 @@
+/* custom.css - Custom styles for modern UI */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+body, html {
+    font-family: 'Inter', sans-serif !important;
+}
+
+/* Apply rounded corners and drop shadows to quadrant cards */
+.quadrant-card {
+    border-radius: 18px; /* Rounded edges */
+    box-shadow: 0 4px 16px rgba(0,0,0,0.12); /* Drop shadow */
+    background: #fff;
+    margin: 12px 0;
+    padding: 18px;
+    transition: box-shadow 0.2s;
+    font-family: 'Inter', sans-serif !important;
+}
+
+.quadrant-card:hover {
+    box-shadow: 0 8px 32px rgba(0,0,0,0.18);
+}
+
+/* Responsive grid for quadrants */
+.dashboard-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    justify-content: space-between;
+    font-family: 'Inter', sans-serif !important;
+}
+
+.dashboard-grid > div {
+    flex: 1 1 45%;
+    min-width: 320px;
+}
+
+/* Navbar styling */
+.custom-navbar {
+    border-radius: 0 0 18px 18px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.10);
+    margin-bottom: 24px;
+    font-family: 'Inter', sans-serif !important;
+}

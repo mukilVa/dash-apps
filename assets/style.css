@@ -1,0 +1,33 @@
+/* Dark mode baseline */
+body {
+    background: #121212;
+    color: #f0f0f0;
+    font-family: system-ui, sans-serif;
+    margin: 0;
+  }
+  
+  /* Simple card */
+  .card {
+    background: #1e1e1e;
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin: 2rem;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.6);
+  }
+  
+  /* Logo top-left */
+  .logo {
+    height: 48px;
+    margin: 1rem 0 0 1.5rem;
+  }
+  
+  /* push content away from edges */
+  .page {
+    max-width: 960px;
+    margin: 0 auto;
+  }
+
+/* style.css */
+.Select-menu-outer {
+    color: black !important; /* Ensures dropdown text is black */
+}

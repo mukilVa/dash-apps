@@ -1,0 +1,9 @@
+# requirements.txt
+# List of required packages for the Dash dashboard app
+# You can add more packages as needed
+
+dash==2.17.0
+flask==3.0.2
+dash-bootstrap-components==1.6.0
+pandas
+plotly
